@@ -1,0 +1,256 @@
+[
+  {
+    "id": 1,
+    "topic": "Articles",
+    "board": "Practice Set (unverified)",
+    "year": null,
+    "difficulty": "medium",
+    "instruction": "Fill in the blanks of the following text with articles where necessary. Some blanks may not require an article. Put a cross [×] in those blanks.",
+    "text": "Though Bangladesh is struggling to achieve (a) ____ status of a middle-income country, it is still beset with many problems. Unemployment is one of (b) ____ big challenges in Bangladesh. Hundreds and thousands of highly educated people are unemployed. (c) ____ government job is like (d) ____ golden deer to many educated youths. Nearly one hundred candidates apply for (e) ____ single post. (f) ____ mentioned problem is becoming acute day by day. Some pragmatic steps need to be taken in this regard. Firstly, (g) ____ government should emphasize technical education. Secondly, (h) ____ educated people should not only run after government jobs. Thirdly, (i) ____ job seekers need to engage in self-employment. We hope the problem will be addressed to boost (j) ____ overall development of Bangladesh.",
+    "blank_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j"
+    ],
+    "answers": {
+      "a": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "“The status” is specified by the following of-phrase."
+      },
+      "b": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "The structure is “one of the + plural noun”."
+      },
+      "c": {
+        "accepted": [
+          "a"
+        ],
+        "rule": "A singular countable noun is introduced for the first time."
+      },
+      "d": {
+        "accepted": [
+          "a"
+        ],
+        "rule": "“A golden deer” is a singular countable noun used in a comparison."
+      },
+      "e": {
+        "accepted": [
+          "a"
+        ],
+        "rule": "“A single” means one."
+      },
+      "f": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "The problem has already been mentioned."
+      },
+      "g": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "“The government” refers to the institution/authority of the country."
+      },
+      "h": {
+        "accepted": [
+          "×",
+          "x"
+        ],
+        "rule": "A plural noun used generally takes no article."
+      },
+      "i": {
+        "accepted": [
+          "×",
+          "x"
+        ],
+        "rule": "“Job seekers” is a general plural noun."
+      },
+      "j": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "“The overall development” refers to the specific development of Bangladesh."
+      }
+    }
+  },
+  {
+    "id": 2,
+    "topic": "Articles",
+    "board": "Practice Set",
+    "year": 2024,
+    "difficulty": "easy",
+    "instruction": "Fill in the blanks with a, an, the, or × (zero article).",
+    "text": "Yesterday I met (a) ____ honest man near (b) ____ school gate. He had (c) ____ umbrella in his hand and (d) ____ book under his arm. He told me that (e) ____ sun rises in (f) ____ east and honesty is (g) ____ best policy. He was carrying (h) ____ orange for his little daughter who lives in (i) ____ village beside (j) ____ Padma.",
+    "blank_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j"
+    ],
+    "answers": {
+      "a": {
+        "accepted": [
+          "an"
+        ],
+        "rule": "“Honest” begins with a vowel sound because h is silent."
+      },
+      "b": {
+        "accepted": [
+          "a"
+        ],
+        "rule": "A school gate is introduced for the first time; no specific gate is identified."
+      },
+      "c": {
+        "accepted": [
+          "an"
+        ],
+        "rule": "“Umbrella” begins with a vowel sound."
+      },
+      "d": {
+        "accepted": [
+          "a"
+        ],
+        "rule": "“Book” is a singular countable noun beginning with a consonant sound."
+      },
+      "e": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "The sun is unique."
+      },
+      "f": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "The names of geographical directions take “the”."
+      },
+      "g": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "Superlative adjectives generally take “the”."
+      },
+      "h": {
+        "accepted": [
+          "an"
+        ],
+        "rule": "“Orange” begins with a vowel sound."
+      },
+      "i": {
+        "accepted": [
+          "a"
+        ],
+        "rule": "A singular countable noun is introduced for the first time."
+      },
+      "j": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "The names of rivers take “the”."
+      }
+    }
+  },
+  {
+    "id": 3,
+    "topic": "Articles",
+    "board": "Practice Set",
+    "year": 2025,
+    "difficulty": "hard",
+    "instruction": "Fill in the blanks with a, an, the, or × (zero article).",
+    "text": "He graduated from (a) ____ university in Dhaka with (b) ____ M.A. degree in English. Though (c) ____ nature has been kind to Bangladesh, (d) ____ poor often suffer during floods. (e) ____ Dhaka of 1971 was very different from today. As (f) ____ European scholar once wrote, (g) ____ bravery is not merely (h) ____ absence of fear, but mastery over it. In (i) ____ long run, (j) ____ perseverance often wins.",
+    "blank_labels": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j"
+    ],
+    "answers": {
+      "a": {
+        "accepted": [
+          "a"
+        ],
+        "rule": "“University” begins with the consonant /y/ sound."
+      },
+      "b": {
+        "accepted": [
+          "an"
+        ],
+        "rule": "The letter M is pronounced “em”, beginning with a vowel sound."
+      },
+      "c": {
+        "accepted": [
+          "×",
+          "x"
+        ],
+        "rule": "“Nature” is used in a general, uncountable sense."
+      },
+      "d": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "“The poor” means a whole class of people."
+      },
+      "e": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "“Dhaka” is made specific by the phrase “of 1971”."
+      },
+      "f": {
+        "accepted": [
+          "a"
+        ],
+        "rule": "“European” begins with the consonant /y/ sound."
+      },
+      "g": {
+        "accepted": [
+          "×",
+          "x"
+        ],
+        "rule": "“Bravery” is an abstract noun used generally."
+      },
+      "h": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "“The absence” is specified by the following of-phrase."
+      },
+      "i": {
+        "accepted": [
+          "the"
+        ],
+        "rule": "The fixed expression is “in the long run”."
+      },
+      "j": {
+        "accepted": [
+          "×",
+          "x"
+        ],
+        "rule": "“Perseverance” is an abstract noun used generally."
+      }
+    }
+  }
+]
