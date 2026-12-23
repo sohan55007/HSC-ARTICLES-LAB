@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f9fb">
+  <title>HSC English 2nd Paper — Articles Test Lab by Sohan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f8f9fb;--surface:#fff;--soft:#f2f4f7;--border:#e4e7ec;--text:#101828;--muted:#667085;--primary:#2563eb;--primary-hover:#1d4ed8;--success:#059669;--success-soft:#ecfdf5;--danger:#dc2626;--danger-soft:#fef2f2;--warning:#d97706;--warning-soft:#fffbeb;--shadow:0 10px 30px -12px rgba(16,24,40,.08);--radius:16px}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;overflow-x:hidden}
+    .watermark{position:fixed;inset:-25%;pointer-events:none;z-index:0;display:grid;grid-template-columns:repeat(4,1fr);gap:90px;transform:rotate(-24deg);opacity:.032;user-select:none}.watermark span{font-weight:800;font-size:38px;letter-spacing:.28em;text-align:center;white-space:nowrap}
+    .container{position:relative;z-index:1;max-width:880px;margin:auto;padding:28px 20px 64px}header,.header-actions,.controls,.control-group,.pill-group,.meta-row,.card-footer,.result-banner,.modal-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}header,.controls,.card-footer,.modal-actions{justify-content:space-between}header{margin-bottom:24px}.brand h1{font:600 28px Newsreader,Georgia,serif;letter-spacing:-.02em}.brand p{font-size:13px;color:var(--muted)}
+    button,select,textarea{font:inherit}.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);font-size:14px;font-weight:500;cursor:pointer}.btn:hover{background:var(--soft)}.btn-primary{background:var(--primary);border-color:var(--primary);color:#fff}.btn-primary:hover{background:var(--primary-hover)}.btn-danger{color:var(--danger);border-color:#fecaca;background:var(--danger-soft)}button:disabled{opacity:.5;cursor:not-allowed}
+    .controls,.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}.controls{padding:14px 16px;margin-bottom:20px}.control-group{gap:8px}.pill-group{gap:2px;padding:3px;border-radius:10px;background:var(--soft)}.pill{border:0;background:transparent;color:var(--muted);padding:6px 12px;border-radius:8px;font-size:13px;font-weight:500;cursor:pointer}.pill.active{background:#fff;color:var(--text);box-shadow:0 1px 3px #00000014}.select-input{max-width:240px;padding:7px 12px;border:1px solid var(--border);border-radius:10px;background:#fff;font-size:13px}
+    .timer{padding:6px 12px;border-radius:999px;background:var(--soft);font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}.timer.urgent{background:var(--danger-soft);color:var(--danger)}
+    .card{padding:30px 32px;margin-bottom:20px}@media(max-width:640px){.container{padding:20px 12px 44px}.card{padding:20px 17px}.brand h1{font-size:25px}.controls{align-items:flex-start}.control-group{width:100%}.select-input{max-width:100%;flex:1}}
+    .meta-row{gap:8px;margin-bottom:14px}.badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;text-transform:capitalize}.easy{background:var(--success-soft);color:var(--success)}.medium{background:var(--warning-soft);color:var(--warning)}.hard{background:var(--danger-soft);color:var(--danger)}.neutral{background:var(--soft);color:var(--muted)}
+    .instruction{font-size:14px;color:var(--muted);margin-bottom:22px;padding-bottom:16px;border-bottom:1px solid var(--border)}.passage{font:400 21px/2.15 Newsreader,Georgia,serif;color:#182230}.blank-wrap{display:inline-flex;align-items:center;gap:4px;margin:0 3px;vertical-align:baseline}.blank-label{font:600 12px Inter,sans-serif;color:var(--muted)}.blank-select{font:600 14px Inter,sans-serif;padding:4px 8px;border:1.5px solid #cbd5e1;border-radius:8px;background:#f8fafc;color:var(--text);min-width:70px;cursor:pointer}.blank-select:focus{outline:2px solid #bfdbfe;border-color:var(--primary)}.blank-select.correct{border-color:var(--success);background:var(--success-soft);color:var(--success)}.blank-select.wrong{border-color:var(--danger);background:var(--danger-soft);color:var(--danger)}.hint{font:600 11px Inter,sans-serif;padding:2px 6px;border-radius:6px}.hint.ok{background:var(--success-soft);color:var(--success)}.hint.no{background:var(--danger-soft);color:var(--danger)}
+    .card-footer{margin-top:28px;padding-top:20px;border-top:1px solid var(--border)}.progress{font-size:13px;color:var(--muted);font-weight:500}.footer-buttons{display:flex;gap:10px;flex-wrap:wrap}.result-banner{gap:24px;margin-bottom:24px}.score-ring{width:96px;height:96px;border-radius:50%;background:conic-gradient(var(--primary) var(--pct,0%),var(--soft) 0);display:grid;place-items:center;flex-shrink:0}.score-inner{width:78px;height:78px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}.score-inner strong{font-size:20px}.score-inner span{font-size:11px;color:var(--muted)}.review-wrap{overflow-x:auto}.review{width:100%;border-collapse:collapse;font-size:14px;min-width:570px}.review th,.review td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}.review th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--soft)}
+    .modal-backdrop{position:fixed;inset:0;background:#0f172a73;display:none;align-items:center;justify-content:center;padding:20px;z-index:50}.modal-backdrop.open{display:flex}.modal{background:#fff;width:100%;max-width:640px;border-radius:18px;padding:24px;box-shadow:0 24px 48px -12px #10182840}.modal h2{font-size:18px;margin-bottom:6px}.modal p{font-size:13px;color:var(--muted);margin-bottom:12px}.modal textarea{width:100%;min-height:220px;font:12.5px ui-monospace,monospace;padding:12px;border:1px solid var(--border);border-radius:10px;background:#f8fafc;resize:vertical;margin-bottom:12px}.modal-status{font-size:13px;margin-bottom:12px;font-weight:500;min-height:20px}.status-error{color:var(--danger)}.status-ok{color:var(--success)}footer{text-align:center;font-size:13px;color:var(--muted);margin-top:32px}footer strong{color:var(--text)}.hidden{display:none!important}
+  </style>
+</head>
+<body>
+  <div class="watermark" id="watermark"></div>
+  <div class="container">
+    <header>
+      <div class="brand"><h1>Articles Test Lab</h1><p>HSC English 2nd Paper • Bangladesh Board Practice • Marks: 5.0 (0.5 × 10)</p></div>
+      <div class="header-actions"><button class="btn" id="openBank">Manage Bank</button></div>
+    </header>
+    <section class="controls">
+      <div class="control-group">
+        <div class="pill-group" id="difficulty"><button class="pill active" data-diff="all">All</button><button class="pill" data-diff="easy">Easy</button><button class="pill" data-diff="medium">Medium</button><button class="pill" data-diff="hard">Hard</button></div>
+        <select class="select-input" id="questionSelect" aria-label="Choose question"></select>
+      </div>
+      <div class="control-group">
+        <div class="pill-group" id="mode"><button class="pill active" data-mode="exam">Exam Mode</button><button class="pill" data-mode="instant">Instant</button></div>
+        <div class="timer" id="timer">05:00</div>
+      </div>
+    </section>
+    <main class="card" id="testCard">
+      <div class="meta-row" id="meta"></div><div class="instruction" id="instruction"></div><div class="passage" id="passage"></div>
+      <div class="card-footer"><div class="progress" id="progress">0 / 10 answered</div><div class="footer-buttons"><button class="btn" id="reset">Reset</button><button class="btn btn-primary" id="submit">Submit &amp; Grade</button></div></div>
+    </main>
+    <section class="card hidden" id="resultCard">
+      <div class="result-banner"><div class="score-ring" id="scoreRing"><div class="score-inner"><strong id="score">0.0</strong><span>/ 5.0</span></div></div><div><h2 id="resultHeading" style="font:600 24px Newsreader,serif;margin-bottom:4px">Result Summary</h2><p id="resultSub" style="font-size:14px;color:var(--muted);margin-bottom:12px"></p><div class="footer-buttons"><button class="btn btn-primary hidden" id="weakRetry">Weak-Rule Retry</button><button class="btn" id="tryAgain">Try Again</button></div></div></div>
+      <div class="review-wrap"><table class="review"><thead><tr><th>Blank</th><th>Your Answer</th><th>Correct</th><th>Grammar Rule</th></tr></thead><tbody id="reviewBody"></tbody></table></div>
+    </section>
+    <footer>Crafted by <strong>Sohan</strong> • HSC English 2nd Paper Practice</footer>
+  </div>
+  <div class="modal-backdrop" id="bankModal" role="dialog" aria-modal="true" aria-labelledby="bankTitle">
+    <div class="modal"><h2 id="bankTitle">Manage Question Bank (JSON)</h2><p>Import a JSON array of question objects into this browser. Imported questions are saved locally on this device. For updates shared with friends, upload your <code>questions.json</code> file and update the app's question data.</p><textarea id="jsonInput" placeholder='[{"id":10,"board":"Practice Set","year":2026,"difficulty":"medium","instruction":"Fill in the blanks...","text":"... (a) ____ ...","blank_labels":["a"],"answers":{"a":{"accepted":["the"],"rule":"Specific noun"}}}]'></textarea><div class="modal-status" id="modalStatus" aria-live="polite"></div><div class="modal-actions"><button class="btn btn-danger" id="resetBank">Reset Local Imports</button><div class="footer-buttons"><button class="btn" id="closeBank">Close</button><button class="btn btn-primary" id="importJson">Import JSON</button></div></div></div>
+  </div>
+<script>
+(() => {
+  'use strict';
+  const STORAGE_KEY = 'sohan_hsc_articles_custom_v1';
+  const DEFAULT_QUESTIONS = [
+    {id:1,topic:'Articles',board:'Practice Set (unverified)',year:null,difficulty:'medium',instruction:'Fill in the blanks of the following text with articles where necessary. Some blanks may not require an article. Put a cross [×] in those blanks.',text:'Though Bangladesh is struggling to achieve (a) ____ status of a middle-income country, it is still beset with many problems. Unemployment is one of (b) ____ big challenges in Bangladesh. Hundreds and thousands of highly educated people are unemployed. (c) ____ government job is like (d) ____ golden deer to many educated youths. Nearly one hundred candidates apply for (e) ____ single post. (f) ____ mentioned problem is becoming acute day by day. Some pragmatic steps need to be taken in this regard. Firstly, (g) ____ government should emphasize technical education. Secondly, (h) ____ educated people should not only run after government jobs. Thirdly, (i) ____ job seekers need to engage in self-employment. We hope the problem will be addressed to boost (j) ____ overall development of Bangladesh.',blank_labels:['a','b','c','d','e','f','g','h','i','j'],answers:{a:{accepted:['the'],rule:'“The status” is specified by the following of-phrase.'},b:{accepted:['the'],rule:'The structure is “one of the + plural noun”.'},c:{accepted:['a'],rule:'A singular countable noun is introduced for the first time.'},d:{accepted:['a'],rule:'“A golden deer” is a singular countable noun used in a comparison.'},e:{accepted:['a'],rule:'“A single” means one.'},f:{accepted:['the'],rule:'The problem has already been mentioned.'},g:{accepted:['the'],rule:'“The government” refers to the institution/authority of the country.'},h:{accepted:['×','x'],rule:'A plural noun used generally takes no article.'},i:{accepted:['×','x'],rule:'“Job seekers” is a general plural noun.'},j:{accepted:['the'],rule:'“The overall development” refers to the specific development of Bangladesh.'}}},
+    {id:2,topic:'Articles',board:'Practice Set',year:2024,difficulty:'easy',instruction:'Fill in the blanks with a, an, the, or × (zero article).',text:'Yesterday I met (a) ____ honest man near (b) ____ school gate. He had (c) ____ umbrella in his hand and (d) ____ book under his arm. He told me that (e) ____ sun rises in (f) ____ east and honesty is (g) ____ best policy. He was carrying (h) ____ orange for his little daughter who lives in (i) ____ village beside (j) ____ Padma.',blank_labels:['a','b','c','d','e','f','g','h','i','j'],answers:{a:{accepted:['an'],rule:'“Honest” begins with a vowel sound because h is silent.'},b:{accepted:['a'],rule:'A school gate is introduced for the first time; no specific gate is identified.'},c:{accepted:['an'],rule:'“Umbrella” begins with a vowel sound.'},d:{accepted:['a'],rule:'“Book” is a singular countable noun beginning with a consonant sound.'},e:{accepted:['the'],rule:'The sun is unique.'},f:{accepted:['the'],rule:'The names of geographical directions take “the”.'},g:{accepted:['the'],rule:'Superlative adjectives generally take “the”.'},h:{accepted:['an'],rule:'“Orange” begins with a vowel sound.'},i:{accepted:['a'],rule:'A singular countable noun is introduced for the first time.'},j:{accepted:['the'],rule:'The names of rivers take “the”.'}}},
+    {id:3,topic:'Articles',board:'Practice Set',year:2025,difficulty:'hard',instruction:'Fill in the blanks with a, an, the, or × (zero article).',text:'He graduated from (a) ____ university in Dhaka with (b) ____ M.A. degree in English. Though (c) ____ nature has been kind to Bangladesh, (d) ____ poor often suffer during floods. (e) ____ Dhaka of 1971 was very different from today. As (f) ____ European scholar once wrote, (g) ____ bravery is not merely (h) ____ absence of fear, but mastery over it. In (i) ____ long run, (j) ____ perseverance often wins.',blank_labels:['a','b','c','d','e','f','g','h','i','j'],answers:{a:{accepted:['a'],rule:'“University” begins with the consonant /y/ sound.'},b:{accepted:['an'],rule:'The letter M is pronounced “em”, beginning with a vowel sound.'},c:{accepted:['×','x'],rule:'“Nature” is used in a general, uncountable sense.'},d:{accepted:['the'],rule:'“The poor” means a whole class of people.'},e:{accepted:['the'],rule:'“Dhaka” is made specific by the phrase “of 1971”.'},f:{accepted:['a'],rule:'“European” begins with the consonant /y/ sound.'},g:{accepted:['×','x'],rule:'“Bravery” is an abstract noun used generally.'},h:{accepted:['the'],rule:'“The absence” is specified by the following of-phrase.'},i:{accepted:['the'],rule:'The fixed expression is “in the long run”.'},j:{accepted:['×','x'],rule:'“Perseverance” is an abstract noun used generally.'}}}
+  ];
+
+  const $ = id => document.getElementById(id);
+  const state = {questions:[], current:null, difficulty:'all', mode:'exam', answers:{}, submitted:false, remaining:300, timerId:null, weakRules:[]};
+  for(let i=0;i<28;i++){const s=document.createElement('span');s.textContent='SOHAN';$('watermark').appendChild(s);}
+  function loadQuestions(){
+    let imported=[];try{const raw=localStorage.getItem(STORAGE_KEY);if(raw) imported=JSON.parse(raw);if(!Array.isArray(imported)) imported=[];}catch(e){imported=[];}
+    state.questions=[...DEFAULT_QUESTIONS,...imported];
+  }
+  function filtered(){return state.questions.filter(q=>state.difficulty==='all'||q.difficulty===state.difficulty);}
+  function answerOptions(){return ['','a','an','the','×'];}
+  function normalize(v){const x=String(v??'').trim().toLowerCase();return x==='x'||x==='×'||x==='none'?'×':x;}
+  function isCorrect(q,label,value){const item=q.answers[label];return !!item && item.accepted.some(a=>normalize(a)===normalize(value));}
+  function updateTimer(){
+    const m=String(Math.floor(state.remaining/60)).padStart(2,'0'),s=String(state.remaining%60).padStart(2,'0');
+    $('timer').textContent=`${m}:${s}`;$('timer').classList.toggle('urgent',state.remaining<=60);
+  }
+  function stopTimer(){if(state.timerId){clearInterval(state.timerId);state.timerId=null;}}
+  function startTimer(){
+    stopTimer();if(state.mode!=='exam'||state.submitted)return;
+    state.timerId=setInterval(()=>{state.remaining--;updateTimer();if(state.remaining<=0){stopTimer();grade(true);}},1000);
+  }
+  function resetClock(){state.remaining=300;updateTimer();startTimer();}
+  function populateSelect(){
+    const list=filtered();$('questionSelect').innerHTML='';
+    if(!list.length){const o=document.createElement('option');o.textContent='No questions in this level';$('questionSelect').appendChild(o);return;}
+    list.forEach((q,i)=>{const o=document.createElement('option');o.value=String(q.id);o.textContent=`${i+1}. ${q.board||'Practice'}${q.year?' • '+q.year:''} — ${q.difficulty}`;$('questionSelect').appendChild(o);});
+    if(!list.some(q=>String(q.id)===String(state.current?.id)))state.current=list[0];
+    $('questionSelect').value=String(state.current.id);
+  }
+  function render(){
+    const q=state.current;if(!q)return;
+    $('meta').innerHTML='';
+    [[q.board||'Practice Set','neutral'],[q.difficulty||'medium',q.difficulty||'medium'],[`${q.blank_labels.length} blanks`,'neutral']].forEach(([t,c])=>{const b=document.createElement('span');b.className=`badge ${c}`;b.textContent=t;$('meta').appendChild(b);});
+    $('instruction').textContent=q.instruction||'Fill in the blanks with appropriate articles.';
+    const holder=$('passage');holder.innerHTML='';
+    const parts=q.text.split(/(\([a-j]\)\s*____)/g);
+    parts.forEach(part=>{const match=part.match(/^\(([a-j])\)\s*____$/);if(!match){holder.appendChild(document.createTextNode(part));return;}
+      const label=match[1],wrap=document.createElement('span');wrap.className='blank-wrap';
+      const tag=document.createElement('span');tag.className='blank-label';tag.textContent=`(${label})`;wrap.appendChild(tag);
+      const select=document.createElement('select');select.className='blank-select';select.setAttribute('aria-label',`Blank ${label}`);select.disabled=state.submitted;
+      answerOptions().forEach(v=>{const opt=document.createElement('option');opt.value=v;opt.textContent=v===''?'—':v;select.appendChild(opt);});
+      select.value=state.answers[label]||'';if(state.submitted){const ok=isCorrect(q,label,select.value);select.classList.add(ok?'correct':'wrong');}
+      select.addEventListener('change',()=>{state.answers[label]=select.value;updateProgress();if(state.mode==='instant'&&select.value){const ok=isCorrect(q,label,select.value);select.classList.toggle('correct',ok);select.classList.toggle('wrong',!ok);let hint=wrap.querySelector('.hint');if(!hint){hint=document.createElement('span');hint.className='hint';wrap.appendChild(hint);}hint.className=`hint ${ok?'ok':'no'}`;hint.textContent=ok?'✓':'✗';}});
+      wrap.appendChild(select);if(state.mode==='instant'&&state.answers[label]){const ok=isCorrect(q,label,state.answers[label]);const hint=document.createElement('span');hint.className=`hint ${ok?'ok':'no'}`;hint.textContent=ok?'✓':'✗';wrap.appendChild(hint);}
+      holder.appendChild(wrap);
+    });
+    updateProgress();$('submit').disabled=state.submitted;$('reset').disabled=state.submitted;
+    $('testCard').classList.remove('hidden');$('resultCard').classList.add('hidden');
+  }
+  function updateProgress(){const q=state.current;const count=q.blank_labels.filter(l=>state.answers[l]).length;$('progress').textContent=`${count} / ${q.blank_labels.length} answered`;}
+  function grade(auto=false){
+    if(state.submitted)return;stopTimer();state.submitted=true;const q=state.current;let correct=0;state.weakRules=[];
+    $('reviewBody').innerHTML='';
+    q.blank_labels.forEach(label=>{const user=state.answers[label]||'—',item=q.answers[label]||{accepted:[],rule:'Rule not provided'},ok=isCorrect(q,label,state.answers[label]||'');if(ok)correct++;else if(item.rule&&!state.weakRules.includes(item.rule))state.weakRules.push(item.rule);
+      const tr=document.createElement('tr');[label, user, item.accepted.join(' / '),item.rule].forEach((value,i)=>{const td=document.createElement('td');td.textContent=i===0?`(${value})`:value;tr.appendChild(td);});$('reviewBody').appendChild(tr);
+    });
+    const marks=(correct/q.blank_labels.length)*5,pct=(correct/q.blank_labels.length)*100;
+    $('score').textContent=marks.toFixed(1);$('scoreRing').style.setProperty('--pct',`${pct}%`);
+    $('resultHeading').textContent=marks>=4?'Excellent work!':marks>=3?'Good effort!':'Keep practising!';
+    $('resultSub').textContent=`${correct} out of ${q.blank_labels.length} correct • ${marks.toFixed(1)} / 5.0 marks${auto?' • Time is up':''}`;
+    $('weakRetry').classList.toggle('hidden',correct===q.blank_labels.length);
+    $('testCard').classList.add('hidden');$('resultCard').classList.remove('hidden');
+  }
+  function resetAttempt(){state.answers={};state.submitted=false;state.weakRules=[];render();resetClock();}
+  function chooseQuestion(id){const q=filtered().find(x=>String(x.id)===String(id));if(!q)return;state.current=q;resetAttempt();}
+  function setDifficulty(d){state.difficulty=d;document.querySelectorAll('#difficulty .pill').forEach(b=>b.classList.toggle('active',b.dataset.diff===d));populateSelect();resetAttempt();}
+  function setMode(m){state.mode=m;document.querySelectorAll('#mode .pill').forEach(b=>b.classList.toggle('active',b.dataset.mode===m));resetAttempt();}
+  function validateQuestion(q,index){
+    if(!q||typeof q!=='object')throw Error(`Question ${index+1} must be an object.`);
+    if(!q.text||typeof q.text!=='string')throw Error(`Question ${index+1}: text is required.`);
+    if(!Array.isArray(q.blank_labels)||q.blank_labels.length!==10)throw Error(`Question ${index+1}: blank_labels must contain exactly 10 labels.`);
+    if(!q.answers||typeof q.answers!=='object')throw Error(`Question ${index+1}: answers object is required.`);
+    for(const label of q.blank_labels){if(!q.answers[label]||!Array.isArray(q.answers[label].accepted)||!q.answers[label].accepted.length)throw Error(`Question ${index+1}: missing accepted answer for blank ${label}.`);}
+    if(!q.difficulty)q.difficulty='medium';if(!['easy','medium','hard'].includes(q.difficulty))throw Error(`Question ${index+1}: difficulty must be easy, medium, or hard.`);
+    return q;
+  }
+  $('difficulty').addEventListener('click',e=>{const b=e.target.closest('[data-diff]');if(b)setDifficulty(b.dataset.diff);});
+  $('mode').addEventListener('click',e=>{const b=e.target.closest('[data-mode]');if(b)setMode(b.dataset.mode);});
+  $('questionSelect').addEventListener('change',e=>chooseQuestion(e.target.value));
+  $('submit').addEventListener('click',()=>grade(false));$('reset').addEventListener('click',resetAttempt);
+  $('tryAgain').addEventListener('click',()=>{resetAttempt();window.scrollTo({top:0,behavior:'smooth'});});
+  $('weakRetry').addEventListener('click',()=>{const list=state.questions.filter(q=>q.id!==state.current.id&&q.difficulty===state.current.difficulty);if(list.length){state.current=list[0];populateSelect();$('questionSelect').value=String(state.current.id);resetAttempt();}else{alert('No other question at this difficulty level is available yet. Add more questions through Manage Bank.');}});
+  $('openBank').addEventListener('click',()=>{$('bankModal').classList.add('open');$('modalStatus').textContent='';});
+  $('closeBank').addEventListener('click',()=>$('bankModal').classList.remove('open'));
+  $('bankModal').addEventListener('click',e=>{if(e.target===$('bankModal'))$('bankModal').classList.remove('open');});
+  $('importJson').addEventListener('click',()=>{
+    const status=$('modalStatus');try{const parsed=JSON.parse($('jsonInput').value);if(!Array.isArray(parsed)||!parsed.length)throw Error('Paste a non-empty JSON array.');const existing=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');const nextId=Math.max(0,...state.questions.map(q=>Number(q.id)||0));const incoming=parsed.map((q,i)=>validateQuestion({...q,id:q.id??nextId+i+1},i));const ids=new Set(state.questions.map(q=>String(q.id)));for(const q of incoming){if(ids.has(String(q.id)))throw Error(`Duplicate question id: ${q.id}. Use unique IDs.`);ids.add(String(q.id));}const combined=[...existing,...incoming];localStorage.setItem(STORAGE_KEY,JSON.stringify(combined));loadQuestions();state.difficulty='all';document.querySelectorAll('#difficulty .pill').forEach(b=>b.classList.toggle('active',b.dataset.diff==='all'));state.current=state.questions[0];populateSelect();resetAttempt();status.className='modal-status status-ok';status.textContent=`Successfully imported ${incoming.length} question(s).`; }catch(err){status.className='modal-status status-error';status.textContent=err.message||'Could not import JSON.';}
+  });
+  $('resetBank').addEventListener('click',()=>{if(!confirm('Remove all locally imported questions from this browser?'))return;localStorage.removeItem(STORAGE_KEY);loadQuestions();state.difficulty='all';document.querySelectorAll('#difficulty .pill').forEach(b=>b.classList.toggle('active',b.dataset.diff==='all'));state.current=state.questions[0];populateSelect();resetAttempt();$('jsonInput').value='';$('modalStatus').className='modal-status status-ok';$('modalStatus').textContent='Local imports have been reset.';});
+  loadQuestions();state.current=state.questions[0];populateSelect();render();resetClock();
+  window.addEventListener('beforeunload',stopTimer);
+})();
+</script>
+</body>
+</html>
